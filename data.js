@@ -7,10 +7,10 @@
 
 window.PORTFOLIO = {
   // ---------------------------------------------------------------- basics
-  name: "[Your Name]",
+  name: "Gowthami Katta",
   title: "[AI / Data Engineer]",                       // your role or target role
   tagline: "I build LLM agents, RAG systems and data applications that turn questions into answers.",
-  location: "[City, Country]",
+  location: "Chennai, India",
   photo: "assets/avatar.svg",                          // replace with assets/photo.jpg (square works best)
   resume: "assets/resume.pdf",                         // put your resume PDF here, or set to "" to hide the button
   openToWork: true,                                    // shows an "Open to opportunities" badge
