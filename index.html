@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <meta name="description" content="Portfolio: projects, skills and experience" />
+    <link rel="icon" href="assets/avatar.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      // apply the saved theme before the page paints (no flash)
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    </script>
+  </head>
+  <body>
+    <header class="nav">
+      <div class="container nav-inner">
+        <a href="#top" class="logo" id="nav-name"></a>
+        <nav aria-label="Sections">
+          <ul class="nav-links" id="nav-links"></ul>
+        </nav>
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">◐</button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero container" id="hero"></section>
+      <section class="section container" id="about" hidden></section>
+      <section class="section container" id="skills" hidden></section>
+      <section class="section container" id="projects" hidden></section>
+      <section class="section container" id="experience" hidden></section>
+      <section class="section container" id="education" hidden></section>
+      <section class="section container" id="certifications" hidden></section>
+      <section class="section container" id="contact" hidden></section>
+    </main>
+
+    <footer class="footer container" id="footer"></footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
